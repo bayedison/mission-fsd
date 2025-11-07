@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo-list html css javascript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+  <div class="container">
+    <div class="todo-app">
+      <img src="To-Do-Img/images/profile-icon.png" alt="">
+<h2>To-do-list
+      <div id="clock"></div>
+</h2>
+      <div class="row">
+ <input type="text" id="input-box" placeholder="tambahkan text anda">
+ <button onclick="tambahTugas()">tambah tugas</button>
+      </div>
+      <div class="right-button" id="output-box">
+ <button onclick="hapusSemuaTugas()">hapus semua</button>
+      </div>
+      <ul id="list-container">
+        <!-- <li class="checked">Daftar Tugas 1</li>
+        <li>Daftar Tugas 2</li>
+        <li>Daftar Tugas 3</li> -->
+      </ul>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
